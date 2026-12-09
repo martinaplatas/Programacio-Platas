@@ -1,9 +1,9 @@
 # Programacio-Platas
 Projectes de l'assignatura de 1r de Batxillerat- El Calamot
 
-**Nom**: 🐴🐈‍⬛ Martina 🐈‍⬛🐴
+**Nom**: 🐴🐈‍⬛ 𝓜𝓪𝓻𝓽𝓲𝓷𝓪 🐈‍⬛🐴
 
-**Cognom**: Platas García
+**Cognom**: 𝓟𝓵𝓪𝓽𝓪𝓼 𝓖𝓪𝓻𝓬𝓲𝓪
 
 **Clase**: 1A
 
