@@ -10,6 +10,11 @@ Projectes de l'assignatura de 1r de Batxillerat- El Calamot
 **Modalitat**: Científic ➕➖✖️➗
 
 ## Presentació:
-M'agraden els cavalls i competir en salt d'obstacles. Tinc una gata que es diu Umbreon.
+M'agraden els cavalls i competir en salt d'obstacles, actualment estic montant a l'Ariege.
 
-Hello wolrd: https://martinaplatas.pyscriptapps.com/broken-cherry/latest/
+Tinc una gata que es diu Umbreon, com el pokemon.
+
+En un futur m'agradoaria poder estudiar veterinaria per fer phisioterapia equina o biomedicina.
+
+## Programes fets:
+<a href="https://martinaplatas.pyscriptapps.com/broken-cherry/latest/" target="_blamk" rel="noopener noreferrer"> Escriptura
