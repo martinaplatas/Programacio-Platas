@@ -10,9 +10,9 @@ Projectes de l'assignatura de 1r de Batxillerat- El Calamot
 **Modalitat**: Científic ➕➖✖️➗
 
 ## Presentació:
-M'agraden els cavalls i competir en salt d'obstacles, actualment estic montant a l'Ariege.
+M'agraden els cavalls i competir en salt d'obstacles, actualment estic montant a l'Ariege 🤍.
 
-Tinc una gata que es diu Umbreon, com el pokemon.
+Tinc una gata que es diu Umbreon, com el pokemon. 🐾
 
 En un futur m'agradoaria poder estudiar veterinaria per fer phisioterapia equina o biomedicina.
 
