@@ -1,1 +1,3 @@
-
+#El meu primer programa en Python (guarda'l com a pas1.py)
+print("Hola! Soc l'ordinador.")
+print("Estic a punt de comneçar.")
