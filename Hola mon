@@ -6,3 +6,7 @@ nom="Martina"       #Text (str): sempre entre cometes
 edat=16             #Número enter (int): sense cometes
 print("Hola",nom,"tens",edat,"anys")
 
+nom=input("Com et dius?")
+any_naixement= in(input("Quin anys vas néixes?"))#Convertim el text a número!
+edat= 2026 -any_naixement
+print("Hola",nom,"aquest any fas",edat, "anys.")
