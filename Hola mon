@@ -1,3 +1,8 @@
 #El meu primer programa en Python (guarda'l com a pas1.py)
 print("Hola! Soc l'ordinador.")
 print("Estic a punt de comneçar.")
+
+nom="Martina"       #Text (str): sempre entre cometes
+edat=16             #Número enter (int): sense cometes
+print("Hola",nom,"tens",edat,"anys")
+
