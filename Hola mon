@@ -10,3 +10,25 @@ nom=input("Com et dius?")
 any_naixement= in(input("Quin anys vas néixes?"))#Convertim el text a número!
 edat= 2026 -any_naixement
 print("Hola",nom,"aquest any fas",edat, "anys.")
+
+
+nota = int(input ("Quina nota has tret (0-10)?"))
+
+if nota >= 9:
+  print("Excel·lent!")
+elif nota >= 5:
+  print("Has aprovat!")
+else:
+  print("Cal repassar una mica més.")
+
+secret = "sol"
+intent = ""
+
+while intent != secret:
+  imtent = input("Endevina la paraula secreta:")
+  if intent == "rendir-se":
+      print ("Has sortit del joc")
+      break
+
+if intent == secret:
+  print("Molt bé! L'has encertat!")
