@@ -34,22 +34,6 @@ if intent == secret:
   print("Molt bé! L'has encertat!")
 
 
-
 # Imprimeix la taula del 3
 for i in range(1,11): # Del 1 al 10 inclosos
   print("3 x", i, "=", 3*i)
-
-
-colors = ["vermell", "verd", "blau", "groc"]
-#Índex:      0          1       2       3
-
-print(colors[0]         # Mostra el "vermell"(el primer!)
-print(colors[2]         # Mostra "blau"
-colors[1] = "taronja"   # Canvia "verd" per "taronja"
-colors.append("lila")   # Afegeix "lila" al final de la llista
-
-
-cominacio = ["R", "V", "B", "G"]
-
-fot fitxa in combinacio:
-  print("Fitxa:", fitxa)
