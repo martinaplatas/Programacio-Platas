@@ -10,4 +10,3 @@ if intent == secreta:
     print("Molt bé! Has encertat la combinació secreta!")
 else: 
     print("No coincideix amb la secreta.")
-    
